@@ -1,13 +1,124 @@
 h1 {
     font-family: Helvetica, Arial, sans-serif;
     font-size: 70px;
-    color: royalblue;
+    color: white;
+}
+
+.career-name {
+    font-family: "Times New Roman", Times, serif;
+    font-style: italic;
+    font-size: 70px;
+    color: white;
 }
 
 .menu-titulo {
-    font-family: Helvetica, Arial, sans-serif;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 500;
-    color:rgb(85, 219, 86);
+    font-size: large;
+    display: flex;
+    justify-content: center;   /* centra el menú */
+    gap: 30px;                 /* espacio entre links */
+    margin-top: 15px;
 }
 
+.subtitulo {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 45px;
+    color: rgb(85, 219, 86);
+}
+
+.subtitulo2 {
+
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 25px;
+    margin-bottom: 20px;
+    color:rgb(58, 146, 223);
+
+}
+
+p {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 18px;
+}
+
+ul {
+    padding-left: 30px;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 18px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+body {
+    margin: 0;
+}
+
+body, html {
+    overflow-y: scroll;
+}
+
+main {
+    margin: 20px;
+}
+
+footer {
+    background-color: #4ab55a;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+.hero {
+    background-image: url("images/rio2.jpg"); /* ruta de tu imagen */
+    background-size: cover;        /* que cubra todo */
+    background-position: center;   /* centrada */
+    background-repeat: no-repeat;  
+    height: 400px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+    margin: 0;
+}
+
+.experience-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 40px 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.experience-table th,
+.experience-table td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+}
+
+.experience-table th {
+    background-color: rgb(58, 146, 223); /* verde estilo portafolio */
+    color: white;
+    text-align: left;
+}
+
+.experience-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.experience-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.experience-table td {
+    vertical-align: top; /* para que la descripción larga se vea bien */
+}
 
